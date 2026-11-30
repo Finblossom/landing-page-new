@@ -31,7 +31,7 @@ window.FINBLOSSOM_CONFIG = {
       subtitle: "Kartu NFC Google Review & Ekosistem Tap",
       description:
         "Tingkatkan ulasan Google Maps, bagikan profil bisnis, atau hubungkan pelanggan ke menu digital hanya lewat satu tap tanpa ribet.",
-      url: "https://nfc.finblossom.id/", // <-- Ganti dengan subdomain NFC final jika berbeda
+      url: "https://satset-smarttap.finblossom.id",
       ctaLabel: "Jelajahi Produk NFC",
       image: "./assets/nfc-card.jpg",
       imageAlt: "Produk Kartu dan Stand NFC Google Reviews by Finblossom",
