@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finblossom — Select Your Service | Portal Produk & Jasa Digital</title>
+  <meta name="description" content="Portal resmi Finblossom. Pilih solusi digital yang kamu butuhkan: Jasa Pembuatan Website & Aplikasi, Kartu NFC Google Review, atau Satset Wedding." />
+  <meta name="theme-color" content="#161853" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Finblossom — Select Your Service" />
+  <meta property="og:description" content="Satu portal, tiga solusi digital dari Finblossom: Website & Aplikasi, NFC Smart Tap, dan Satset Wedding." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.finblossom.id/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./assets/finblossom-icon-dark.png" />
+
+  <!-- Fonts: Inter (matching finblossom.id) + Space Grotesk for game-HUD display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-arena" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb--pink"></div>
+    <div class="bg-orb bg-orb--indigo"></div>
+    <div class="bg-scanline"></div>
+  </div>
+
+  <!-- Top Navigation / HUD Bar -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a href="https://www.finblossom.id/" class="brand-lockup" aria-label="Finblossom Home">
+        <img src="./assets/finblossom-logo-light.png" alt="Finblossom" class="brand-logo brand-logo--for-dark" />
+        <img src="./assets/finblossom-logo-dark.png" alt="Finblossom" class="brand-logo brand-logo--for-light" />
+        <span class="brand-pill">PORTAL</span>
+      </a>
+
+      <div class="topbar__actions">
+        <button type="button" class="hud-btn" id="sfxToggle" aria-pressed="false" title="Aktifkan/Matikan efek suara klik">
+          <span class="hud-btn__icon" id="sfxIcon" aria-hidden="true">🔇</span>
+          <span class="hud-btn__text">SFX: OFF</span>
+        </button>
+
+        <button type="button" class="theme-switch" id="themeToggle" role="switch" aria-checked="false" aria-label="Ganti tema terang atau gelap" title="Ganti tema tampilan">
+          <span class="theme-switch__label" id="themeLabel">Dark</span>
+          <span class="theme-switch__track" aria-hidden="true">
+            <span class="theme-switch__thumb"></span>
+          </span>
+        </button>
+
+        <a href="https://wa.me/6282150263668" target="_blank" rel="noopener noreferrer" class="wa-link" id="waQuickLink">
+          <span class="wa-dot" aria-hidden="true"></span>
+          <span>Konsultasi</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Stage -->
+  <main class="stage">
+    <!-- Hero / Prompt Header -->
+    <section class="hero" aria-labelledby="portal-heading">
+      <div class="hero__eyebrow">
+        <span class="eyebrow-pulse" aria-hidden="true"></span>
+        <span>FIN BLOSSOM HUB &bull; 03 DIGITAL SOLUTIONS</span>
+      </div>
+      <h1 id="portal-heading" class="hero__title">
+        SELECT YOUR <span class="text-gradient">SERVICE</span>
+      </h1>
+      <p class="hero__subtitle">
+        Pilih layanan atau produk yang ingin kamu tuju. Klik kartu untuk langsung meluncur ke portal masing-masing.
+      </p>
+
+      <!-- Mobile Quick Switcher (visible on small screens for instant character-select feel) -->
+      <div class="mobile-tabs" role="tablist" aria-label="Pilih produk cepat" id="mobileTabs">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- Character / Project Select Roster (Left: NFC | Center: Web & App | Right: Satset Wedding) -->
+    <section class="roster-wrapper" aria-label="Pilihan Produk dan Jasa Finblossom">
+      <div class="roster" id="projectRoster">
+        <!-- Cards rendered dynamically from config.js -->
+      </div>
+    </section>
+
+    <!-- Bottom Game-HUD Selection Bar -->
+    <section class="selection-hud" aria-live="polite" id="selectionHud">
+      <div class="selection-hud__left">
+        <span class="hud-tag" id="hudSlotTag">SLOT 02 // MAIN CLASS</span>
+        <div class="hud-active-info">
+          <strong id="hudActiveTitle">Website &amp; Aplikasi</strong>
+          <span class="hud-divider" aria-hidden="true">•</span>
+          <span id="hudActiveSub" class="hud-active-sub">Jasa Pembuatan Website, Web App &amp; Mobile App</span>
+        </div>
+      </div>
+
+      <div class="selection-hud__right">
+        <div class="kbd-hints" aria-hidden="true">
+          <span class="kbd">←</span>
+          <span class="kbd">→</span>
+          <span class="kbd-label">Pilih</span>
+          <span class="kbd">Enter</span>
+          <span class="kbd-label">Buka</span>
+        </div>
+        <a href="https://web.finblossom.id/" class="hud-launch-btn" id="hudLaunchBtn">
+          <span id="hudLaunchLabel">Mulai Project Web &amp; App</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__copy">
+        &copy; <span id="yearNow">2026</span> <strong>Finblossom</strong>. Teknologi yang dekat dengan keseharian bisnis.
+      </p>
+      <div class="footer__links">
+        <a href="mailto:finblossom.studio@gmail.com" id="footerEmail">finblossom.studio@gmail.com</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://wa.me/6282150263668" target="_blank" rel="noopener noreferrer" id="footerWa">WhatsApp Studio</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Snappy Warp Transition Overlay on Redirect -->
+  <div class="warp-overlay" id="warpOverlay" aria-hidden="true">
+    <div class="warp-overlay__card">
+      <img src="./assets/finblossom-icon-light.png" alt="" class="warp-logo" />
+      <div class="warp-spinner"></div>
+      <p class="warp-overlay__eyebrow">LAUNCHING PORTAL</p>
+      <h2 class="warp-overlay__title" id="warpTitle">Website &amp; Aplikasi</h2>
+      <p class="warp-overlay__url" id="warpUrl">web.finblossom.id</p>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
