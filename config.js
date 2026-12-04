@@ -53,7 +53,7 @@ window.FINBLOSSOM_CONFIG = {
       subtitle: "Jasa Pembuatan Website, Web App & Mobile App",
       description:
         "Layanan utama Finblossom. Kami merancang dan membangun website modern, sistem kasir/dashboard, hingga aplikasi custom yang cepat & siap scale.",
-      url: "https://web.finblossom.id/", // <-- Ganti dengan subdomain Jasa Website final Anda
+      url: "https://webapp.finblossom.id/",
       ctaLabel: "Mulai Project Web & App",
       image: "./assets/web-app-product.jpg",
       imageAlt: "Ilustrasi 3D Layanan Pembuatan Website dan Aplikasi Finblossom",
