@@ -10,7 +10,7 @@ window.FINBLOSSOM_CONFIG = {
     logoLightUrl: "./assets/finblossom-logo-light.png",
     logoDarkUrl: "./assets/finblossom-logo-dark.png",
     iconUrl: "./assets/finblossom-icon-dark.png",
-    whatsappUrl: "https://wa.me/6282150263668?text=Halo%20Finblossom%2C%20saya%20ingin%20konsultasi%20terkait%20produk%20dan%20jasa%20yang%20tersedia.",
+    whatsappUrl: "https://wa.me/6282123797092?text=Halo%20Finblossom%2C%20saya%20ingin%20konsultasi%20terkait%20produk%20dan%20jasa%20yang%20tersedia.",
     email: "finblossom.studio@gmail.com",
   },
 
